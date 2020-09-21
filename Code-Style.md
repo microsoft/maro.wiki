@@ -28,12 +28,7 @@ class XxxYyyZzz():
             is_test (bool): details.
                 i.e. ...
 
-            i.e. ...
-
-        Returns:
-            ...
-            i.e.
-     
+            i.e. ...     
         """
         pass
 
