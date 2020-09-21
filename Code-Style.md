@@ -5,12 +5,12 @@ Generally speaking, we follow [Google Python Style Guide](https://google.github.
 - Line length: maximum line length is 120 characters.
 - Comments: never mix code and comment in one line.
 - Parameter list: use type declaration as much as you can.
-- Function call: use key-world arguments.
+- Function call: use keyword arguments.
 - String format: use `"` if you can, use `f-Strings`.
 - Log: use `maro.utils.logger`.
-- Exection: define them in `maro.utils.exception`.
+- Exception: define them in `maro.utils.exception`.
 - Docstring for class/function.
-  - Definnation of class/function.
+  - Definition of class/function.
   - Arguments explanation.
   - Returns explanation.
 
