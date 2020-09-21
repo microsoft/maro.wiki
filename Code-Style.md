@@ -24,7 +24,6 @@ class XxxYyyZzz():
         Args:
             quota (int): details.
                 i.e. ...
-
             is_test (bool): details.
                 i.e. ...
 
