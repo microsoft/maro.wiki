@@ -11,5 +11,49 @@ Generally speaking, we follow [Google Python Style Guid](https://google.github.i
 - Exection: define them in `maro.utils.exception`.
 - Docstring for class/function.
   - Definnation of class/function.
-  - Arguments explanitation.
-  - Returns explanitation.
+  - Arguments explanation.
+  - Returns explanation.
+
+```python
+class XxxYyyZzz():
+    def __init___(self, quota: int, is_test: bool):
+        """
+        One line summary.
+            Details.
+
+        Args:
+            quota (int): details.
+                i.e. ...
+
+            is_test (bool): details.
+                i.e. ...
+
+            i.e. ...
+
+        Returns:
+            ...
+            i.e.
+     
+        """
+        pass
+
+    def run(self):
+        """
+        ...
+
+        Returns:
+            Details.
+            i.e.
+        """
+        pass
+```
+
+- Naming
+  - File naming: xxx_yyy_zzz.py (noun structure)
+    - Abstract class file naming: abs_xxx_yyy.py
+  - Class naming: XxxYyyZzz (noun structure)
+    - Abstract class naming: AbsXxxYyy
+  - Function naming: verb/verb + noun
+    - Private function: _xxx_yyy
+    - Public function: xxx_yyy
+
