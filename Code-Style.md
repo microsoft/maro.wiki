@@ -1,6 +1,6 @@
 ## Python Style
 
-Generally speaking, we follow [Google Python Style Guid](https://google.github.io/styleguide/pyguide.html), and the differences/highlights are the below points:
+Generally speaking, we follow [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html), and the differences/highlights are the below points:
 
 - Line length: maximum line length is 120 characters.
 - Comments: never mix code and comment in one line.
