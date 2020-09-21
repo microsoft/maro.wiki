@@ -38,7 +38,7 @@ class XxxYyyZzz():
 
         Returns:
             Details.
-            i.e.
+            i.e. ...
         """
         pass
 ```
