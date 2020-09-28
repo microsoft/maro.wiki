@@ -16,28 +16,40 @@ Generally speaking, we follow [Google Python Style Guide](https://google.github.
 
 ```python
 class XxxYyyZzz():
+    """Summary of the class here.
+
+    Details.
+
+    Attributes:
+        public_attribute_1: Introduction of this attribute.
+        public_attribute_2: ...
+        ...
+    """
+
     def __init___(self, quota: int, is_test: bool):
-        """
-        One line summary.
-            Details.
+        """One line summary.
+        
+        Details.
 
         Args:
-            quota (int): details.
-                i.e. ...
-            is_test (bool): details.
-                i.e. ...
-
-            i.e. ...     
+            quota (int): Details.
+                E.g. ...
+            is_test (bool): Details.
+            ...     
         """
         pass
 
-    def run(self):
-        """
-        ...
+    def run(self, para1: int, para2: bool = True):
+        """One line summary.
+
+        Details.
+
+        Args:
+            para1 (int): Details.
+            para2 (bool): Details. Default to True.
 
         Returns:
-            Details.
-            i.e. ...
+            type: Details.
         """
         pass
 ```
