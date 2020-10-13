@@ -46,7 +46,7 @@ class XxxYyyZzz():
 
         Args:
             para1 (int): Details.
-            para2 (bool): Details. Default to True.
+            para2 (bool): Details. Defaults to True.
 
         Returns:
             type: Details.
