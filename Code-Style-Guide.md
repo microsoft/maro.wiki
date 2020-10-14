@@ -66,5 +66,17 @@ class XxxYyyZzz():
 - Import
   - Inter block order: native lib, 3rd party lib, privative lib.
   - Intra block order: alphabet order.
+  - A blank line is needed between blocks.
+
+```python
+import io
+import os
+
+import numpy as np
+import pandas as pd
+
+from maro.backends.frame import FrameBase
+from maro.event_buffer import EventBuffer
+```
 
 - File format: `LF`.
