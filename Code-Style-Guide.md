@@ -64,9 +64,9 @@ class XxxYyyZzz():
     - Public function: xxx_yyy
 
 - Import
-  - Inter block order: native lib, 3rd party lib, privative lib.
-  - Intra block order: alphabet order.
-  - A blank line is needed between blocks.
+  - Import blocks order: native lib, 3rd party lib, privative lib.
+  - In each import block, package are listed in alphabet order.
+  - Between blocks, a blank line is needed.
 
 ```python
 import io
