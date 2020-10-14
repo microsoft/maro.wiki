@@ -68,15 +68,15 @@ class XxxYyyZzz():
   - In each import block, package are listed in alphabet order.
   - Between blocks, a blank line is needed.
 
-```python
-import io
-import os
+  ```python
+  import io
+  import os
 
-import numpy as np
-import pandas as pd
+  import numpy as np
+  import pandas as pd
 
-from maro.backends.frame import FrameBase
-from maro.event_buffer import EventBuffer
-```
+  from maro.backends.frame import FrameBase
+  from maro.event_buffer import EventBuffer
+  ```
 
 - File format: `LF`.
