@@ -11,3 +11,7 @@
   - `vx.y_feature_zzz`, it is a feature branch for version branch `vx.y`.
     - `vx.y_feature_zzz.task_uuu`, it is a task branch for feature branch `vx.y_feature_zzz`.
     - `vx.y_feature_zzz.bug_uuu`, it is a bug branch for feature branch `vx.y_feature_zzz`.
+
+- Git branch management
+  - When requesting a PR, if possible, use rebase rather than merge. Rebase is the better choice in most cases.
+  - Make sure the PR's size (number of changed files) is moderate. If the PR is too large, split it into multiple ones.
