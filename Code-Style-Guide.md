@@ -9,14 +9,18 @@ If your working IDE is VSCode, we recommend you to install and use these extensi
 
 ## Auto-formatting Scripts
 
+MARO uses `isort` and `black` to automatically format code, and uses `flake8` and `editorconfig-checker` to check code:
+
 ```sh
-isort --setting-path .github/linters/tox.ini
-
-flake8 --config .github/linters/tox.ini
-
+isort . --settings-path ./.github/linters/pyproject.toml
+black . --config ./.github/linters/pyproject.toml
+flake8 . --config .github/linters/tox.ini
 # PATH: Directory or file path of your changes.
 editorconfig-checker --config .editorconfig PATH
 ```
+
+It is worthy to notice that `black` will try to collapse multiple lines into one when possible. If you want to leave the code as what it is, you could use "magic trailing comma" to interact with black. Please see [Black's documentation](https://black.readthedocs.io/en/stable/the_black_code_style/current_style.html#the-magic-trailing-comma) for details.
+
 
 ## Python Style
 
