@@ -1,3 +1,23 @@
+## Extension Recommendation
+
+### VSCode
+
+If your working IDE is VSCode, we recommend you to install and use these extensions:
+* **Code Spell Checker**: Check the spelling of your code and help you fix the typo in time.
+* **EditorConfig for VS Code**: Automatically fix formatting issues according to the *.editorconfig* file when saving.
+* **Trailing Spaces**: Automatically remove the unwanted trailing spaces when saving.
+
+## Auto-formatting Scripts
+
+```sh
+isort --setting-path .github/linters/tox.ini
+
+flake8 --config .github/linters/tox.ini
+
+# PATH: Directory or file path of your changes.
+editorconfig-checker --config .editorconfig PATH
+```
+
 ## Python Style
 
 Generally speaking, we follow [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html), and the differences/highlights are the below points:
