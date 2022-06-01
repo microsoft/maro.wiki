@@ -12,8 +12,8 @@ If your working IDE is VSCode, we recommend you to install and use these extensi
 MARO uses `isort` and `black` to automatically format code, and uses `flake8` and `editorconfig-checker` to check code:
 
 ```sh
-isort . --settings-path ./.github/linters/pyproject.toml
-black . --config ./.github/linters/pyproject.toml
+isort . --settings-path .github/linters/pyproject.toml
+black . --config .github/linters/pyproject.toml
 flake8 . --config .github/linters/tox.ini
 # PATH: Directory or file path of your changes.
 editorconfig-checker --config .editorconfig PATH
