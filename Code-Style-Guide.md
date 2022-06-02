@@ -21,6 +21,8 @@ editorconfig-checker --config .editorconfig PATH
 
 It is worthy to notice that `black` will try to collapse multiple lines into one when possible. If you want to leave the code as what it is, you could use "magic trailing comma" to interact with black. Please see [Black's documentation](https://black.readthedocs.io/en/stable/the_black_code_style/current_style.html#the-magic-trailing-comma) for details.
 
+In addition, although it is not strictly required, we strongly recommend using [add-trailing-comma](https://github.com/asottile/add-trailing-comma) to add trailing commas to calls and literals.
+
 
 ## Python Style
 
