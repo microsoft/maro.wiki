@@ -3,4 +3,4 @@ For contributors who want to join MARO team, please:
 
     *Remember to click the **Join** button of **microsoft**(https://github.com/microsoft/, the official Microsoft Github organization for open source projects).*
 
-2. Search team **microsoft/MARO** and apply to join. Or, provide your alias and account to the administrators directly.
+2. Currently, team **microsoft/MARO** is a secret team that is only visible to its members. So, please provide your alias and account to the Jinyu/Huoran to add you as a member.
